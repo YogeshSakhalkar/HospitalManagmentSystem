@@ -32,4 +32,13 @@ public class PatientTestService {
         int update = patientRepository.updatePatientNameWithId("John Cena", 1L);
         System.out.println(update);
     }
+
+    @Test
+    void testPatient(){
+        List<Patient> patientList = patientRepository.getAllPatientsWithAppointments();
+
+        for(var p: patientList) {
+            System.out.println(p);
+        }
+    }
 }
